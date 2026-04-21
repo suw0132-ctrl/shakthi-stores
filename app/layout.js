@@ -12,7 +12,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className="bg-gray-50 text-gray-900">
-        <Navbar />
+        <Navbar variant="dark"/>
         <main className="mx-auto max-w-6xl px-4 py-10">
           {children}
         </main>
